@@ -29,7 +29,7 @@ question-level M-block operators) is described in the paper Appendix.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-org>/medcot-audit
+git clone <this-repository>
 cd medcot-audit
 pip install -e .
 ```
@@ -138,15 +138,7 @@ of the same script and can be used directly for comparison.
 
 ## Citation
 
-```bibtex
-@inproceedings{xu2026medcot,
-  title     = {Right Diagnoses, Decorative Reasoning: A Perturbation Audit
-               of Medical Chain-of-Thought},
-  author    = {<anonymous during review>},
-  booktitle = {Proceedings of EMNLP},
-  year      = {2026}
-}
-```
+A BibTeX entry will be added once the accompanying paper is published.
 
 ## License
 

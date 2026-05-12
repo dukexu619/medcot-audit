@@ -9,7 +9,7 @@ description = "A perturbation audit toolkit for medical chain-of-thought faithfu
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "Apache-2.0"}
-authors = [{name = "Anonymous (under review)"}]
+authors = [{name = "medcot-audit contributors"}]
 keywords = ["chain-of-thought", "faithfulness", "medical-nlp", "audit", "llm-evaluation"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -52,10 +52,6 @@ dev = [
 
 [project.scripts]
 medcot-audit = "medcot_audit.cli:main"
-
-[project.urls]
-Homepage = "https://github.com/<your-org>/medcot-audit"
-Paper = "https://aclanthology.org/<placeholder>"
 
 [tool.setuptools.packages.find]
 include = ["medcot_audit*"]
