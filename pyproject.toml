@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medcot-audit"
+version = "0.1.0"
+description = "A perturbation audit toolkit for medical chain-of-thought faithfulness"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "Anonymous (under review)"}]
+keywords = ["chain-of-thought", "faithfulness", "medical-nlp", "audit", "llm-evaluation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "datasets>=2.14",
+    "tqdm>=4.65",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+hf = [
+    "torch>=2.0",
+    "transformers>=4.40",
+    "accelerate>=0.25",
+]
+api = [
+    "openai>=1.0",
+    "anthropic>=0.20",
+]
+analysis = [
+    "matplotlib>=3.6",
+    "scipy>=1.10",
+]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.1",
+    "mypy>=1.5",
+]
+
+[project.scripts]
+medcot-audit = "medcot_audit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/<your-org>/medcot-audit"
+Paper = "https://aclanthology.org/<placeholder>"
+
+[tool.setuptools.packages.find]
+include = ["medcot_audit*"]
+
+[tool.setuptools.package-data]
+medcot_audit = ["py.typed"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E501"]  # line length handled by formatter
